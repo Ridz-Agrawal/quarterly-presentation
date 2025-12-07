@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quarterly Earnings — Reveal.js</title>
+
+  <!-- Reveal.js from unpkg (CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/solarized.css" id="theme">
+
+  <!-- Highlight.js for code highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/default.min.css">
+
+  <!-- KaTeX (optional) for fast math rendering; Reveal will use MathJax plugin but KaTeX CSS keeps things tidy -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+
+  <style>
+    /* Small tweaks */
+    .email { font-size: 0.9rem; opacity: 0.9; }
+    pre code { font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title slide -->
+    <section>
+      <h1>Quarterly Earnings Report</h1>
+      <h3>Modern interactive presentation (Reveal.js)</h3>
+      <p class="email">Contact: <a href="mailto:24f2004330@ds.study.iitm.ac.in">24f2004330@ds.study.iitm.ac.in</a></p>
+      <aside class="notes">
+        Welcome stakeholders — quick intro points you can mention.
+      </aside>
+    </section>
+
+    <!-- Markdown slide (uses data-markdown) -->
+    <section data-markdown>
+      <script type="text/template">
+
+## Executive Summary
+
+- Revenue grew **8.5%** QoQ.
+- Operating margin improved due to cost rationalization.
+- Key focus: digital channels and risk-adjusted lending.
+
+> Note: This slide is authored in **Markdown** — easy to edit.
+
+      </script>
+      <aside class="notes">
+        Point out the top-line numbers and high-level drivers (digital adoption, cost control).
+      </aside>
+    </section>
+
+    <!-- Slide with animated fragments -->
+    <section>
+      <h2>Highlights</h2>
+      <ul>
+        <li class="fragment">Total Revenue: <strong>$1.24B</strong></li>
+        <li class="fragment">Net Income: <strong>$210M</strong></li>
+        <li class="fragment">Customer Growth: <strong>+3.9%</strong></li>
+      </ul>
+      <aside class="notes">
+        Use the fragments to reveal items one-by-one as you speak.
+      </aside>
+    </section>
+
+    <!-- Code sample with syntax highlighting -->
+    <section>
+      <h2>Example: Simple ROI calculation (JavaScript)</h2>
+      <pre><code class="language-javascript">// calculate simple ROI
+function roi(gain, cost) {
+  return ((gain - cost) / cost) * 100;
+}
+console.log(roi(1200, 1000)); // 20 (%)
+</code></pre>
+      <aside class="notes">
+        Explain the formula and show how to plug in numbers from the model.
+      </aside>
+    </section>
+
+    <!-- Math / formula slide -->
+    <section>
+      <h2>Key Financial Formula</h2>
+      <p>Net Present Value (NPV):</p>
+      <p class="fragment">\(\mathrm{NPV} = \sum_{t=0}^{T} \dfrac{C_t}{(1+r)^t}\)</p>
+      <p class="fragment">Where: \(C_t\) = cashflow at time \(t\), \(r\) = discount rate.</p>
+      <aside class="notes">
+        Walk through the discounting concept and indicate typical discount rate assumptions.
+      </aside>
+    </section>
+
+    <!-- Slide with speaker notes and multiple fragments -->
+    <section>
+      <h2>Action Items</h2>
+      <ol>
+        <li class="fragment">Finalize FY plan by Jan 15</li>
+        <li class="fragment">Approve additional $5M for digital projects</li>
+        <li class="fragment">Audit top 10 loan files for credit quality</li>
+      </ol>
+      <aside class="notes">
+        Assign owners and deadlines while presenting.
+      </aside>
+    </section>
+
+    <!-- Closing slide -->
+    <section>
+      <h2>Thank you</h2>
+      <p>Questions? Reach me at <a href="mailto:24f2004330@ds.study.iitm.ac.in">24f2004330@ds.study.iitm.ac.in</a></p>
+      <aside class="notes">
+        Invite Q&A and next steps.
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<!-- Reveal core + plugins -->
+<script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/markdown/markdown.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/highlight/highlight.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/notes/notes.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/math/math.js"></script>
+
+<!-- Highlight.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+
+<script>
+  // Initialize Reveal
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath ],
+    // Math plugin configuration (uses MathJax)
+    math: {
+      mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js'
+    }
+  });
+
+  // Optional: initialize highlight.js (Reveal's plugin usually handles it)
+  if (window.hljs) hljs.highlightAll();
+</script>
+
+</body>
+</html>
